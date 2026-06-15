@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/bg_gray">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔓 Level Packs"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/blue_primary"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Unlock 50 more challenges per pack!"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btn_buy_python"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🐍  Python Pack — $2.99 (50 challenges)"
+        android:backgroundTint="@color/blue_primary"
+        android:textColor="@color/white"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btn_buy_js"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🌐  JavaScript Pack — $2.99 (50 challenges)"
+        android:backgroundTint="@color/blue_primary"
+        android:textColor="@color/white"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btn_buy_html"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="📄  HTML Pack — $2.99 (50 challenges)"
+        android:backgroundTint="@color/blue_primary"
+        android:textColor="@color/white"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btn_buy_bundle"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="⭐  Ultimate Bundle — $6.99 (all 3 packs)"
+        android:backgroundTint="@color/accent_orange"
+        android:textColor="@color/white"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Purchases are tied to your Google account and restore automatically."
+        android:textSize="12sp"
+        android:textColor="@color/text_secondary"
+        android:gravity="center"/>
+
+</LinearLayout>

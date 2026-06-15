@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BugBuster</string>
+    <string name="btn_play">PLAY</string>
+    <string name="btn_store">Level Packs</string>
+    <string name="btn_replay">Play Again</string>
+    <string name="btn_home">Home</string>
+    <string name="label_python">Python</string>
+    <string name="label_js">JavaScript</string>
+    <string name="label_html">HTML</string>
+    <string name="label_easy">Easy</string>
+    <string name="label_medium">Medium</string>
+    <string name="label_hard">Hard</string>
+    <string name="hint_tap_line">Tap the buggy line, then pick the fix below</string>
+</resources>
